@@ -1,7 +1,9 @@
 # Fuzzy KAN-Based Bidirectional Fast Time-Series AnomalyDetection for Industrial Multi-Sensor Signals
 
+This repository provides a PyTorch implementation of FuKAN ([paper](https://ieeexplore.ieee.org/abstract/document/11698567)).
+
 ## Framework
-<img src="https://github.com/infogroup502/FuKAN/blob/main/img/workflow.png" width="850px">
+<img src="https://github.com/infogroup502/FuKAN/blob/main/img/model.png" width="850px">
 
 ## Requirements
 The recommended requirements for LFTSAD are specified as follows:
@@ -43,21 +45,22 @@ There are six files/folders in the source
 ## Usage
 1. Install Python 3.6, PyTorch >= 1.4.0
 2. Download the datasets
-3. To train and evaluate LFTSAD on a dataset, run the following command:
+3. To train and evaluate FuKAN on a dataset, run the following command:
 ```bash
 python main.py 
 ```
 
 ## BibTex Citation
 ```bash
-@ARTICLE{11006753,
-  author={Chen, Lei and Tang, Jiajun and Zou, Ying and Liu, Xuxin and Xie, Xingquan and Deng, Guangyang},
-  journal={IEEE Transactions on Neural Networks and Learning Systems}, 
-  title={Lightweight and Fast Time-Series Anomaly Detection via Point-Level and Sequence-Level Reconstruction Discrepancy}, 
-  year={2025},
-  volume={36},
-  number={9},
-  pages={17295-17309},
-  keywords={Accuracy;Computer architecture;Computational modeling;Anomaly detection;Image edge detection;Training;Learning systems;Fourth Industrial Revolution;Time series analysis;Real-time systems;All-multilayer perceptron network (MLP)-based anomaly detection;lightweight network and design;point-level and sequence-level;reconstruction discrepancy;time-series anomaly detection (TSAD)},
-  doi={10.1109/TNNLS.2025.3565807}}
+@ARTICLE{11698567,
+  author={Chen, Lei and Hu, Bowen and Zou, Ying and Tan, Weihua and Peng, Jiaao and Lu, Ming},
+  journal={IEEE Transactions on Big Data}, 
+  title={Fuzzy KAN-Based Bidirectional Fast Time-Series Anomaly Detection for Industrial Multi-Sensor Signals}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-19},
+  keywords={Modeling;Timing;Anomaly detection;Accuracy;Signal detection;Image sensors;Measurement;Fuzzy logic;Contrastive learning;Labeling;Multi-sensor signal;Time-Series anomaly detection;Fuzzy KAN network;Lightweight architecture;Bidirectional learning},
+  doi={10.1109/TBDATA.2026.3735650}}
+
 ```
